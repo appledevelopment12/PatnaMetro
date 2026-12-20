@@ -13,7 +13,18 @@ class AppDelegate: UIResponder, UIApplicationDelegate {
 
 
     func application(_ application: UIApplication, didFinishLaunchingWithOptions launchOptions: [UIApplication.LaunchOptionsKey: Any]?) -> Bool {
-       // _ = NetworkManager.shared   // Start monitoring
+        // Watch connectivity; refresh stations whenever we come back online.
+        NetworkMonitor.shared.start()
+        NotificationCenter.default.addObserver(forName: .networkStatusChanged, object: nil, queue: .main) { note in
+            guard (note.object as? Bool) == true else { return }
+            Task { @MainActor in await StationRepository.shared.refresh() }
+        }
+
+        // Load live station + places data in the background. App works offline with bundled data meanwhile.
+        Task { @MainActor in
+            await StationRepository.shared.refresh()
+            await PlaceRepository.shared.refresh()
+        }
         return true
     }
 

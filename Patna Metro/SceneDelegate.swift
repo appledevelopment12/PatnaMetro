@@ -2,7 +2,9 @@
 //  SceneDelegate.swift
 //  Patna Metro
 //
-//  Created by Rohit on 20/09/25.
+//  The app's UI is built in code now:
+//  Splash (animated)  →  Language picker (first launch only)  →  Tabs.
+//  Changing the language rebuilds the tabs so every screen updates.
 //
 
 import UIKit
@@ -11,51 +13,53 @@ class SceneDelegate: UIResponder, UIWindowSceneDelegate {
 
     var window: UIWindow?
 
-
     func scene(_ scene: UIScene, willConnectTo session: UISceneSession, options connectionOptions: UIScene.ConnectionOptions) {
-        // Use this method to optionally configure and attach the UIWindow `window` to the provided UIWindowScene `scene`.
-        // If using a storyboard, the `window` property will automatically be initialized and attached to the scene.
-        // This delegate does not imply the connecting scene or session are new (see `application:configurationForConnectingSceneSession` instead).
-        guard let _ = (scene as? UIWindowScene) else { return }
+        guard let windowScene = scene as? UIWindowScene else { return }
+        let window = UIWindow(windowScene: windowScene)
+        window.tintColor = Theme.navy
+        window.overrideUserInterfaceStyle = .light   // colours are designed for light mode
+        self.window = window
+
+        let splash = SplashVC()
+        splash.onFinish = { [weak self] in self?.showNextAfterSplash() }
+        window.rootViewController = splash
+        window.makeKeyAndVisible()
+
+        NotificationCenter.default.addObserver(self, selector: #selector(languageChanged),
+                                               name: .languageDidChange, object: nil)
     }
 
-    func sceneDidDisconnect(_ scene: UIScene) {
-        // Called as the scene is being released by the system.
-        // This occurs shortly after the scene enters the background, or when its session is discarded.
-        // Release any resources associated with this scene that can be re-created the next time the scene connects.
-        // The scene may re-connect later, as its session was not necessarily discarded (see `application:didDiscardSceneSessions` instead).
-        print("sceneDidDisconnect")
+    private func showNextAfterSplash() {
+        if LanguageManager.shared.hasChosenLanguage {
+            setRoot(MainTabBarController())
+        } else {
+            let language = LanguageVC()
+            language.onContinue = { [weak self] in self?.setRoot(MainTabBarController()) }
+            setRoot(language)
+        }
+    }
+
+    /// Rebuild the tabs in the new language, keeping the selected tab.
+    @objc private func languageChanged() {
+        guard let tabs = window?.rootViewController as? MainTabBarController else { return }
+        let selected = tabs.selectedIndex
+        let fresh = MainTabBarController()
+        fresh.loadViewIfNeeded()
+        fresh.selectedIndex = selected
+        setRoot(fresh)
+    }
+
+    private func setRoot(_ vc: UIViewController) {
+        guard let window else { return }
+        window.rootViewController = vc
+        UIView.transition(with: window, duration: 0.35, options: .transitionCrossDissolve, animations: nil)
     }
 
     func sceneDidBecomeActive(_ scene: UIScene) {
-        // Called when the scene has moved from an inactive state to an active state.
-        // Use this method to restart any tasks that were paused (or not yet started) when the scene was inactive.
-        print("sceneDidBecomeActive")
-
+        // Refresh station status when the app comes back to the foreground.
+        Task { @MainActor in
+            await StationRepository.shared.refresh()
+            await PlaceRepository.shared.refresh()
+        }
     }
-
-    func sceneWillResignActive(_ scene: UIScene) {
-        // Called when the scene will move from an active state to an inactive state.
-        // This may occur due to temporary interruptions (ex. an incoming phone call).
-        print("sceneWillResignActive")
-
-    }
-
-    func sceneWillEnterForeground(_ scene: UIScene) {
-        // Called as the scene transitions from the background to the foreground.
-        // Use this method to undo the changes made on entering the background.
-        print("sceneWillEnterForeground")
-
-    }
-
-    func sceneDidEnterBackground(_ scene: UIScene) {
-        // Called as the scene transitions from the foreground to the background.
-        // Use this method to save data, release shared resources, and store enough scene-specific state information
-        // to restore the scene back to its current state.
-        print("sceneDidEnterBackground")
-
-    }
-
-
 }
-

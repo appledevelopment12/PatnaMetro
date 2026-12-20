@@ -7,10 +7,34 @@
 	objects = {
 
 /* Begin PBXBuildFile section */
+		0E0E4483A311972127092582 /* PlacesData.swift in Sources */ = {isa = PBXBuildFile; fileRef = 639C43FEBD3C110262DE4FCF /* PlacesData.swift */; };
+		105345BAA4FFDD4242AC8A44 /* NetworkMonitor.swift in Sources */ = {isa = PBXBuildFile; fileRef = 045C410E945D07F014A6E31A /* NetworkMonitor.swift */; };
+		15874155ACB027CFE0388D0E /* StationPickerVC.swift in Sources */ = {isa = PBXBuildFile; fileRef = 088543CD98F68767F56A456F /* StationPickerVC.swift */; };
+		19684AFB9B1C798514F18C66 /* LineDetailVC.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2C46439E95ADEF56796047EB /* LineDetailVC.swift */; };
+		274D415FA55E9F3C84B45307 /* LocationService.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9C834B76B281F0632B235837 /* LocationService.swift */; };
+		416E4565BC469BDC4F2FDEDC /* PlaceDetailVC.swift in Sources */ = {isa = PBXBuildFile; fileRef = EE164C3788C51667CAF3C97B /* PlaceDetailVC.swift */; };
+		5BCB4253A13CA76896CDA535 /* RecentSearchStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0D094213B88E579BBE969717 /* RecentSearchStore.swift */; };
+		5DF945CA8272A413AD4B620F /* RouteResultVC.swift in Sources */ = {isa = PBXBuildFile; fileRef = EEA1444D9E8D8BF71B6A18E5 /* RouteResultVC.swift */; };
+		6974474BB41BAF2C07E4EC9C /* PlaceRepository.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0C0848CD9588CD32E27B9718 /* PlaceRepository.swift */; };
+		697E44668D1BCE19CD9E359E /* AppHelpers.swift in Sources */ = {isa = PBXBuildFile; fileRef = 36FB4E8A8C1E0B56A3C2A1CE /* AppHelpers.swift */; };
+		6B2947D9A8E354B54DF477C1 /* SplashVC.swift in Sources */ = {isa = PBXBuildFile; fileRef = FB1847838CDE55E05F1DEEF2 /* SplashVC.swift */; };
+		782A426094D4A7A514640D08 /* FareCalculator.swift in Sources */ = {isa = PBXBuildFile; fileRef = 99F648CFA0DF018E0C53F441 /* FareCalculator.swift */; };
+		86FF4F5BBD4ECCD6DE2ED505 /* StationListVC.swift in Sources */ = {isa = PBXBuildFile; fileRef = B2DD4D0AB7B16B0085C11321 /* StationListVC.swift */; };
+		9AFF498382C11808DC1552BB /* ExploreComponents.swift in Sources */ = {isa = PBXBuildFile; fileRef = 73BB4FE0BD9BC33453561A55 /* ExploreComponents.swift */; };
+		9D98424EAEB36619773B2F2A /* MainTabBarController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 832C42F6B723737ADBE1ECA3 /* MainTabBarController.swift */; };
+		A82C48C585DF93D0856D0DBE /* APIClient.swift in Sources */ = {isa = PBXBuildFile; fileRef = FDEC40288C1B7A242F07DCBD /* APIClient.swift */; };
+		AF454AB49F2A54A2CE3156F5 /* BannerCarouselView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 363745969AB10A4B48523E8B /* BannerCarouselView.swift */; };
+		B535455FBB1C99372262412A /* MetroNetworkData.swift in Sources */ = {isa = PBXBuildFile; fileRef = EC0F4845BCFC873A69F5C736 /* MetroNetworkData.swift */; };
+		BEDA4C8598325E9AFE8C3DDE /* SettingsVC.swift in Sources */ = {isa = PBXBuildFile; fileRef = A09B402D827A95730647A16C /* SettingsVC.swift */; };
+		C2EB4C299DCAF2F1EAE1535B /* RouteFinder.swift in Sources */ = {isa = PBXBuildFile; fileRef = 20DD4EFCB2D6C81DD9063930 /* RouteFinder.swift */; };
+		C3E247F2B0BAC07C4F3440E7 /* Localization.swift in Sources */ = {isa = PBXBuildFile; fileRef = 00404A8F9CA3B040A79E3603 /* Localization.swift */; };
+		C51A419DAF5C52927B4BBAA2 /* StationRepository.swift in Sources */ = {isa = PBXBuildFile; fileRef = B9C3426E979589BAF6774516 /* StationRepository.swift */; };
 		C652A9D186E34DC5E0DB1C23 /* Pods_Patna_Metro.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 4B62BE8F9341C0F028F43CD1 /* Pods_Patna_Metro.framework */; };
-		F907945C2EF119F300294A7C /* CheckNewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = F907945B2EF119F300294A7C /* CheckNewModel.swift */; };
+		C6794673B912606EDB3C5A3A /* PlaceModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2961425CBF18CDC27171AFC1 /* PlaceModel.swift */; };
+		DBAB4AD786BA4425D4CD57EB /* ExploreVC.swift in Sources */ = {isa = PBXBuildFile; fileRef = 955D4FC1AB6549CF9F527C8D /* ExploreVC.swift */; };
+		EB0147B39CE4A6F48E6F4C89 /* LanguageVC.swift in Sources */ = {isa = PBXBuildFile; fileRef = 86BF4847B0DAD2F60E5D63E6 /* LanguageVC.swift */; };
+		F538453B802C45D82427862D /* Theme.swift in Sources */ = {isa = PBXBuildFile; fileRef = B82542CBB4AFD1851A76E4C7 /* Theme.swift */; };
 		F91C815B2E8198AF00F2E861 /* MetroMapVC.swift in Sources */ = {isa = PBXBuildFile; fileRef = F91C815A2E8198AF00F2E861 /* MetroMapVC.swift */; };
-		F91C815D2E827DCF00F2E861 /* NetWorkManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = F91C815C2E827DCF00F2E861 /* NetWorkManager.swift */; };
 		F95A67E42E7EA42800A9B476 /* MetroModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = F95A67D02E7EA42800A9B476 /* MetroModel.swift */; };
 		F95A67E52E7EA42800A9B476 /* HomeVC.swift in Sources */ = {isa = PBXBuildFile; fileRef = F95A67D22E7EA42800A9B476 /* HomeVC.swift */; };
 		F95A67E62E7EA42800A9B476 /* PlanYourJournyVC.swift in Sources */ = {isa = PBXBuildFile; fileRef = F95A67D32E7EA42800A9B476 /* PlanYourJournyVC.swift */; };
@@ -18,7 +42,6 @@
 		F95A67E82E7EA42800A9B476 /* ViewExtension.swift in Sources */ = {isa = PBXBuildFile; fileRef = F95A67D72E7EA42800A9B476 /* ViewExtension.swift */; };
 		F95A67E92E7EA42800A9B476 /* AppDelegate.swift in Sources */ = {isa = PBXBuildFile; fileRef = F95A67DA2E7EA42800A9B476 /* AppDelegate.swift */; };
 		F95A67EA2E7EA42800A9B476 /* SceneDelegate.swift in Sources */ = {isa = PBXBuildFile; fileRef = F95A67E12E7EA42800A9B476 /* SceneDelegate.swift */; };
-		F95A67EB2E7EA42800A9B476 /* ViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = F95A67E22E7EA42800A9B476 /* ViewController.swift */; };
 		F95A67EC2E7EA42800A9B476 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = F95A67DB2E7EA42800A9B476 /* Assets.xcassets */; };
 		F95A67EE2E7EA42800A9B476 /* LaunchScreen.storyboard in Resources */ = {isa = PBXBuildFile; fileRef = F95A67DE2E7EA42800A9B476 /* LaunchScreen.storyboard */; };
 		F95A67EF2E7EA42800A9B476 /* Main.storyboard in Resources */ = {isa = PBXBuildFile; fileRef = F95A67E02E7EA42800A9B476 /* Main.storyboard */; };
@@ -26,12 +49,34 @@
 /* End PBXBuildFile section */
 
 /* Begin PBXFileReference section */
+		00404A8F9CA3B040A79E3603 /* Localization.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Localization.swift; sourceTree = "<group>"; };
 		00B10E4D5AD9016061FA48B9 /* Pods-Patna Metro.debug.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-Patna Metro.debug.xcconfig"; path = "Target Support Files/Pods-Patna Metro/Pods-Patna Metro.debug.xcconfig"; sourceTree = "<group>"; };
+		045C410E945D07F014A6E31A /* NetworkMonitor.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = NetworkMonitor.swift; sourceTree = "<group>"; };
+		088543CD98F68767F56A456F /* StationPickerVC.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = StationPickerVC.swift; sourceTree = "<group>"; };
+		0C0848CD9588CD32E27B9718 /* PlaceRepository.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PlaceRepository.swift; sourceTree = "<group>"; };
+		0D094213B88E579BBE969717 /* RecentSearchStore.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RecentSearchStore.swift; sourceTree = "<group>"; };
+		20DD4EFCB2D6C81DD9063930 /* RouteFinder.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RouteFinder.swift; sourceTree = "<group>"; };
+		2961425CBF18CDC27171AFC1 /* PlaceModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PlaceModel.swift; sourceTree = "<group>"; };
+		2C46439E95ADEF56796047EB /* LineDetailVC.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LineDetailVC.swift; sourceTree = "<group>"; };
+		363745969AB10A4B48523E8B /* BannerCarouselView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BannerCarouselView.swift; sourceTree = "<group>"; };
+		36FB4E8A8C1E0B56A3C2A1CE /* AppHelpers.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppHelpers.swift; sourceTree = "<group>"; };
 		381429EDF2D55709E5F6947C /* Pods-Patna Metro.release.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-Patna Metro.release.xcconfig"; path = "Target Support Files/Pods-Patna Metro/Pods-Patna Metro.release.xcconfig"; sourceTree = "<group>"; };
 		4B62BE8F9341C0F028F43CD1 /* Pods_Patna_Metro.framework */ = {isa = PBXFileReference; explicitFileType = wrapper.framework; includeInIndex = 0; path = Pods_Patna_Metro.framework; sourceTree = BUILT_PRODUCTS_DIR; };
-		F907945B2EF119F300294A7C /* CheckNewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CheckNewModel.swift; sourceTree = "<group>"; };
+		639C43FEBD3C110262DE4FCF /* PlacesData.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PlacesData.swift; sourceTree = "<group>"; };
+		73BB4FE0BD9BC33453561A55 /* ExploreComponents.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ExploreComponents.swift; sourceTree = "<group>"; };
+		832C42F6B723737ADBE1ECA3 /* MainTabBarController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MainTabBarController.swift; sourceTree = "<group>"; };
+		86BF4847B0DAD2F60E5D63E6 /* LanguageVC.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LanguageVC.swift; sourceTree = "<group>"; };
+		955D4FC1AB6549CF9F527C8D /* ExploreVC.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ExploreVC.swift; sourceTree = "<group>"; };
+		99F648CFA0DF018E0C53F441 /* FareCalculator.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FareCalculator.swift; sourceTree = "<group>"; };
+		9C834B76B281F0632B235837 /* LocationService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LocationService.swift; sourceTree = "<group>"; };
+		A09B402D827A95730647A16C /* SettingsVC.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SettingsVC.swift; sourceTree = "<group>"; };
+		B2DD4D0AB7B16B0085C11321 /* StationListVC.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = StationListVC.swift; sourceTree = "<group>"; };
+		B82542CBB4AFD1851A76E4C7 /* Theme.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Theme.swift; sourceTree = "<group>"; };
+		B9C3426E979589BAF6774516 /* StationRepository.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = StationRepository.swift; sourceTree = "<group>"; };
+		EC0F4845BCFC873A69F5C736 /* MetroNetworkData.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MetroNetworkData.swift; sourceTree = "<group>"; };
+		EE164C3788C51667CAF3C97B /* PlaceDetailVC.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PlaceDetailVC.swift; sourceTree = "<group>"; };
+		EEA1444D9E8D8BF71B6A18E5 /* RouteResultVC.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RouteResultVC.swift; sourceTree = "<group>"; };
 		F91C815A2E8198AF00F2E861 /* MetroMapVC.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MetroMapVC.swift; sourceTree = "<group>"; };
-		F91C815C2E827DCF00F2E861 /* NetWorkManager.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = NetWorkManager.swift; sourceTree = "<group>"; };
 		F95A67872E7E9B6800A9B476 /* Patna Metro.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = "Patna Metro.app"; sourceTree = BUILT_PRODUCTS_DIR; };
 		F95A67D02E7EA42800A9B476 /* MetroModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MetroModel.swift; sourceTree = "<group>"; };
 		F95A67D22E7EA42800A9B476 /* HomeVC.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HomeVC.swift; sourceTree = "<group>"; };
@@ -44,8 +89,9 @@
 		F95A67DD2E7EA42800A9B476 /* Base */ = {isa = PBXFileReference; lastKnownFileType = file.storyboard; name = Base; path = Base.lproj/LaunchScreen.storyboard; sourceTree = "<group>"; };
 		F95A67DF2E7EA42800A9B476 /* Base */ = {isa = PBXFileReference; lastKnownFileType = file.storyboard; name = Base; path = Base.lproj/Main.storyboard; sourceTree = "<group>"; };
 		F95A67E12E7EA42800A9B476 /* SceneDelegate.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SceneDelegate.swift; sourceTree = "<group>"; };
-		F95A67E22E7EA42800A9B476 /* ViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ViewController.swift; sourceTree = "<group>"; };
 		F95A67F02E7EBF9C00A9B476 /* RouteVC.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RouteVC.swift; sourceTree = "<group>"; };
+		FB1847838CDE55E05F1DEEF2 /* SplashVC.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SplashVC.swift; sourceTree = "<group>"; };
+		FDEC40288C1B7A242F07DCBD /* APIClient.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = APIClient.swift; sourceTree = "<group>"; };
 /* End PBXFileReference section */
 
 /* Begin PBXFrameworksBuildPhase section */
@@ -99,7 +145,9 @@
 			isa = PBXGroup;
 			children = (
 				F95A67D02E7EA42800A9B476 /* MetroModel.swift */,
-				F907945B2EF119F300294A7C /* CheckNewModel.swift */,
+				EC0F4845BCFC873A69F5C736 /* MetroNetworkData.swift */,
+				2961425CBF18CDC27171AFC1 /* PlaceModel.swift */,
+				639C43FEBD3C110262DE4FCF /* PlacesData.swift */,
 			);
 			path = Model;
 			sourceTree = "<group>";
@@ -108,10 +156,21 @@
 			isa = PBXGroup;
 			children = (
 				F95A67D22E7EA42800A9B476 /* HomeVC.swift */,
-				F91C815C2E827DCF00F2E861 /* NetWorkManager.swift */,
 				F95A67D32E7EA42800A9B476 /* PlanYourJournyVC.swift */,
 				F95A67F02E7EBF9C00A9B476 /* RouteVC.swift */,
 				F91C815A2E8198AF00F2E861 /* MetroMapVC.swift */,
+				B2DD4D0AB7B16B0085C11321 /* StationListVC.swift */,
+				FB1847838CDE55E05F1DEEF2 /* SplashVC.swift */,
+				86BF4847B0DAD2F60E5D63E6 /* LanguageVC.swift */,
+				832C42F6B723737ADBE1ECA3 /* MainTabBarController.swift */,
+				363745969AB10A4B48523E8B /* BannerCarouselView.swift */,
+				088543CD98F68767F56A456F /* StationPickerVC.swift */,
+				EEA1444D9E8D8BF71B6A18E5 /* RouteResultVC.swift */,
+				A09B402D827A95730647A16C /* SettingsVC.swift */,
+				73BB4FE0BD9BC33453561A55 /* ExploreComponents.swift */,
+				955D4FC1AB6549CF9F527C8D /* ExploreVC.swift */,
+				EE164C3788C51667CAF3C97B /* PlaceDetailVC.swift */,
+				2C46439E95ADEF56796047EB /* LineDetailVC.swift */,
 			);
 			path = View;
 			sourceTree = "<group>";
@@ -130,6 +189,9 @@
 			children = (
 				F95A67D62E7EA42800A9B476 /* Designable.swift */,
 				F95A67D72E7EA42800A9B476 /* ViewExtension.swift */,
+				36FB4E8A8C1E0B56A3C2A1CE /* AppHelpers.swift */,
+				00404A8F9CA3B040A79E3603 /* Localization.swift */,
+				B82542CBB4AFD1851A76E4C7 /* Theme.swift */,
 			);
 			path = Helper;
 			sourceTree = "<group>";
@@ -137,6 +199,14 @@
 		F95A67D92E7EA42800A9B476 /* Service */ = {
 			isa = PBXGroup;
 			children = (
+				FDEC40288C1B7A242F07DCBD /* APIClient.swift */,
+				045C410E945D07F014A6E31A /* NetworkMonitor.swift */,
+				B9C3426E979589BAF6774516 /* StationRepository.swift */,
+				20DD4EFCB2D6C81DD9063930 /* RouteFinder.swift */,
+				99F648CFA0DF018E0C53F441 /* FareCalculator.swift */,
+				9C834B76B281F0632B235837 /* LocationService.swift */,
+				0D094213B88E579BBE969717 /* RecentSearchStore.swift */,
+				0C0848CD9588CD32E27B9718 /* PlaceRepository.swift */,
 			);
 			path = Service;
 			sourceTree = "<group>";
@@ -153,7 +223,6 @@
 				F95A67DE2E7EA42800A9B476 /* LaunchScreen.storyboard */,
 				F95A67E02E7EA42800A9B476 /* Main.storyboard */,
 				F95A67E12E7EA42800A9B476 /* SceneDelegate.swift */,
-				F95A67E22E7EA42800A9B476 /* ViewController.swift */,
 			);
 			path = "Patna Metro";
 			sourceTree = "<group>";
@@ -235,9 +304,13 @@
 			inputFileListPaths = (
 				"${PODS_ROOT}/Target Support Files/Pods-Patna Metro/Pods-Patna Metro-frameworks-${CONFIGURATION}-input-files.xcfilelist",
 			);
+			inputPaths = (
+			);
 			name = "[CP] Embed Pods Frameworks";
 			outputFileListPaths = (
 				"${PODS_ROOT}/Target Support Files/Pods-Patna Metro/Pods-Patna Metro-frameworks-${CONFIGURATION}-output-files.xcfilelist",
+			);
+			outputPaths = (
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 			shellPath = /bin/sh;
@@ -277,14 +350,37 @@
 				F95A67E52E7EA42800A9B476 /* HomeVC.swift in Sources */,
 				F95A67E62E7EA42800A9B476 /* PlanYourJournyVC.swift in Sources */,
 				F91C815B2E8198AF00F2E861 /* MetroMapVC.swift in Sources */,
-				F91C815D2E827DCF00F2E861 /* NetWorkManager.swift in Sources */,
 				F95A67E72E7EA42800A9B476 /* Designable.swift in Sources */,
 				F95A67F12E7EBF9C00A9B476 /* RouteVC.swift in Sources */,
-				F907945C2EF119F300294A7C /* CheckNewModel.swift in Sources */,
 				F95A67E82E7EA42800A9B476 /* ViewExtension.swift in Sources */,
 				F95A67E92E7EA42800A9B476 /* AppDelegate.swift in Sources */,
 				F95A67EA2E7EA42800A9B476 /* SceneDelegate.swift in Sources */,
-				F95A67EB2E7EA42800A9B476 /* ViewController.swift in Sources */,
+				B535455FBB1C99372262412A /* MetroNetworkData.swift in Sources */,
+				86FF4F5BBD4ECCD6DE2ED505 /* StationListVC.swift in Sources */,
+				697E44668D1BCE19CD9E359E /* AppHelpers.swift in Sources */,
+				A82C48C585DF93D0856D0DBE /* APIClient.swift in Sources */,
+				105345BAA4FFDD4242AC8A44 /* NetworkMonitor.swift in Sources */,
+				C51A419DAF5C52927B4BBAA2 /* StationRepository.swift in Sources */,
+				C2EB4C299DCAF2F1EAE1535B /* RouteFinder.swift in Sources */,
+				782A426094D4A7A514640D08 /* FareCalculator.swift in Sources */,
+				274D415FA55E9F3C84B45307 /* LocationService.swift in Sources */,
+				5BCB4253A13CA76896CDA535 /* RecentSearchStore.swift in Sources */,
+				C3E247F2B0BAC07C4F3440E7 /* Localization.swift in Sources */,
+				F538453B802C45D82427862D /* Theme.swift in Sources */,
+				6B2947D9A8E354B54DF477C1 /* SplashVC.swift in Sources */,
+				EB0147B39CE4A6F48E6F4C89 /* LanguageVC.swift in Sources */,
+				9D98424EAEB36619773B2F2A /* MainTabBarController.swift in Sources */,
+				AF454AB49F2A54A2CE3156F5 /* BannerCarouselView.swift in Sources */,
+				15874155ACB027CFE0388D0E /* StationPickerVC.swift in Sources */,
+				5DF945CA8272A413AD4B620F /* RouteResultVC.swift in Sources */,
+				BEDA4C8598325E9AFE8C3DDE /* SettingsVC.swift in Sources */,
+				C6794673B912606EDB3C5A3A /* PlaceModel.swift in Sources */,
+				0E0E4483A311972127092582 /* PlacesData.swift in Sources */,
+				6974474BB41BAF2C07E4EC9C /* PlaceRepository.swift in Sources */,
+				9AFF498382C11808DC1552BB /* ExploreComponents.swift in Sources */,
+				DBAB4AD786BA4425D4CD57EB /* ExploreVC.swift in Sources */,
+				416E4565BC469BDC4F2FDEDC /* PlaceDetailVC.swift in Sources */,
+				19684AFB9B1C798514F18C66 /* LineDetailVC.swift in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -322,9 +418,10 @@
 				ENABLE_USER_SCRIPT_SANDBOXING = NO;
 				GENERATE_INFOPLIST_FILE = YES;
 				INFOPLIST_FILE = "Patna Metro/Info.plist";
+				INFOPLIST_KEY_NSLocalNetworkUsageDescription = "Used to connect to the Patna Metro development server on your network.";
+				INFOPLIST_KEY_NSLocationWhenInUseUsageDescription = "Your location is used to find the nearest Patna Metro station.";
 				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
 				INFOPLIST_KEY_UILaunchStoryboardName = LaunchScreen;
-				INFOPLIST_KEY_UIMainStoryboardFile = Main;
 				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
 				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
 				LD_RUNPATH_SEARCH_PATHS = (
@@ -352,9 +449,10 @@
 				ENABLE_USER_SCRIPT_SANDBOXING = NO;
 				GENERATE_INFOPLIST_FILE = YES;
 				INFOPLIST_FILE = "Patna Metro/Info.plist";
+				INFOPLIST_KEY_NSLocalNetworkUsageDescription = "Used to connect to the Patna Metro development server on your network.";
+				INFOPLIST_KEY_NSLocationWhenInUseUsageDescription = "Your location is used to find the nearest Patna Metro station.";
 				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
 				INFOPLIST_KEY_UILaunchStoryboardName = LaunchScreen;
-				INFOPLIST_KEY_UIMainStoryboardFile = Main;
 				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
 				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
 				LD_RUNPATH_SEARCH_PATHS = (
